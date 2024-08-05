@@ -1,0 +1,5 @@
+.idea
+
+# Restored: the supply-chain payload removed these.
+.env
+.env.production
